@@ -8,6 +8,13 @@ I’m interested in the space where business analysis meets AI-assisted product 
 
 This GitHub is my home for personal projects, reusable notes, and lessons from building.
 
+## A little about me 🌷
+
+- I enjoy making complicated things easier to understand.
+- I’m curious about how people, processes, and products fit together.
+- I like turning a big idea into a small, practical next step.
+- Learning by building, one small project at a time.
+
 ## My focus
 
 | Area | What I explore |
@@ -37,10 +44,15 @@ Public projects will be added here as they are ready to share.
 
 [Explore my repositories](https://github.com/chinochiry?tab=repositories)
 
----
 
-### Xin chào 👋
+## Currently exploring 🌱
 
-Mình là Katherine, định hướng **Business Analyst & AI Product Builder**. Mình quan tâm đến việc làm rõ nhu cầu nghiệp vụ, thiết kế quy trình và ứng dụng AI để xây dựng những công cụ hữu ích.
+- How AI can help turn rough ideas into clearer requirements and useful prototypes.
+- How to make everyday workflows simpler and easier to follow.
+- How to document the thinking behind a product, from the first question to lessons learned.
 
-Đây là nơi mình lưu dự án cá nhân, chia sẻ tài liệu và ghi lại bài học trong quá trình làm việc, học hỏi và xây sản phẩm.
+## Let’s connect 💬
+
+I’d love to exchange ideas about business analysis, thoughtful workflows, and practical AI projects. If something here sparks an idea, feel free to start a conversation in the relevant repository’s Issues.
+
+*Curiosity, clear thinking, and small steps forward.* ✨
