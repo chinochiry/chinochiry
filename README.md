@@ -32,15 +32,14 @@ This GitHub is my home for personal projects, reusable notes, and lessons from b
 - Build a small version that makes the idea tangible.
 - Check the result against realistic scenarios and document what to improve.
 
-## Growing this portfolio
+## Selected projects 🌿
 
-I’m building this space around three kinds of work:
+| Project | What it explores | Stage |
+| --- | --- | --- |
+| [Local AI Data Entry](https://github.com/chinochiry/local-ai-data-entry) | Turning conversational notes into an editable customer table with local AI, structured output, and validation. | Runnable personal prototype |
+| [Rooftop Garden](https://github.com/chinochiry/rooftop-garden) | Plant profiles, growth observations, care logs, and a referenced gardening knowledge library. | Discovery & planning; documentation only |
 
-- **Project case studies** — the problem, decisions, solution, and lessons learned.
-- **BA & AI playbook** — reusable templates, checklists, and practical notes.
-- **Small product experiments** — focused tools and prototypes with clear documentation.
-
-Public projects will be added here as they are ready to share.
+These repositories share both the idea and its current limits. I’m growing this portfolio with practical experiments, clear requirements, and lessons from building.
 
 [Explore my repositories](https://github.com/chinochiry?tab=repositories)
 
