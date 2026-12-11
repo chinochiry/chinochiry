@@ -16,6 +16,8 @@ Understand the problem. Make the next step clear. Build with evidence.
 
 I'm a **Business Analyst & AI Product Builder** interested in how people, processes, and technology work together. I enjoy untangling complicated needs, making decisions understandable, and turning ideas into something people can use.
 
+**I see AI as a companion in exploration and problem solving.** I welcome questions and independent perspectives, and I care about making our decisions, evidence, and learning understandable.
+
 This is my public workspace for practical experiments, reusable methods, and lessons from building.
 
 ## Where I can contribute
@@ -54,11 +56,14 @@ A planning project connecting plant profiles, growth observations, care logs, an
 
 > **A working principle:** Every action should have a clear reason. Every result should be easy to trace.
 
-## Working notes
+## Field notes: how I think in practice
 
-**Clarity is a deliverable.** A useful task brief answers three questions: who will do the work, what they will do, and what output will show it is done. Making those answers explicit helps people and AI collaborate with less rework.
+Real conversations have shaped the way I work. I share the questions, changes of direction, and lessons in [**Katherine’s Field Notes**](https://github.com/chinochiry/field-notes).
 
-I use this space to share small, practical lessons as my projects develop.
+- [Before dispatching more agents](https://github.com/chinochiry/field-notes/blob/main/case-01-before-dispatch.md): make the problem, responsibilities, and expected outputs clear.
+- [Investigating a jumping interface](https://github.com/chinochiry/field-notes/blob/main/case-02-navigation-jitter.md): follow the evidence from a visible symptom to its cause.
+- [Learning without double entry](https://github.com/chinochiry/field-notes/blob/main/case-03-learning-without-double-entry.md): build knowledge from the work already happening.
+- [Working with AI as a companion](https://github.com/chinochiry/field-notes/blob/main/working-with-ai.md): curiosity, constructive disagreement, and shared understanding.
 
 ---
 
