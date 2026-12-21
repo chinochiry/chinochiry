@@ -63,7 +63,7 @@ Real conversations have shaped the way I work. I share the questions, changes of
 - [Before dispatching more agents](https://github.com/chinochiry/field-notes/blob/main/case-01-before-dispatch.md): make the problem, responsibilities, and expected outputs clear.
 - [Investigating a jumping interface](https://github.com/chinochiry/field-notes/blob/main/case-02-navigation-jitter.md): follow the evidence from a visible symptom to its cause.
 - [Learning without double entry](https://github.com/chinochiry/field-notes/blob/main/case-03-learning-without-double-entry.md): build knowledge from the work already happening.
-- [Working with AI as a companion](https://github.com/chinochiry/field-notes/blob/main/working-with-ai.md): curiosity, constructive disagreement, and shared understanding.
+- [Picking up interrupted work with AI](https://github.com/chinochiry/field-notes/blob/main/working-with-ai.md#a-handoff-i-can-use-after-an-interruption) shows how I capture what we decided, what we tested, and the one check still missing.
 
 ---
 
